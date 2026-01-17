@@ -55,7 +55,10 @@ In order to connect to the test server, you must authenticate it with Hytale usi
 
 ## Verifying The Plugin
 You can verify the plugin has loaded by running the `/uiplugin` command 
+<img width="117" height="35" alt="image" src="https://github.com/user-attachments/assets/de083c24-ced4-4c2b-8858-bfcd85cab6c0" />
+
 in game. It will print "UiPlugin ok". To see the GUI, run `/ui`.
+<img width="952" height="668" alt="image" src="https://github.com/user-attachments/assets/c6997c0b-b6f9-413a-84e9-e8dd3c23a3e2" />
 
 ---
 **Updated by Kru3en**
